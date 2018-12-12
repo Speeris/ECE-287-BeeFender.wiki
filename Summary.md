@@ -1,0 +1,3 @@
+Our game is a tribute to Atari’s Defender. It captures all of the basic necessities of a great video game: colorful 2D sprites with quick movements, the measuring of the user’s hand-eye coordination, and the exciting objective of saving your home (or in this case, your hive) from danger.
+
+We thank our classmates Lucy Rukstales and Michaela Mitchell for getting us started with their code. They helped us get the fundamentals we needed to go forward in our project and without them, BeeFender would not be what it is today.
