@@ -1,0 +1,2 @@
+An essential part to video games is the display. Without the display, there would be nothing to control or play. The FPGA can display on a computer monitor through a VGA, an easy to use port which allows for the control of simple graphics and colors through timing and mathematical planning. 
+Once the VGA is displaying color and simple graphics, the next challenge is getting these to move around the screen. We have 60 frames per second for our display, which means you basically redraw the graphic over and over again but in a slightly different spot, 60 times a second. 
